@@ -84,3 +84,9 @@ yarn start:prod
 
 `POST /ingestion/trigger/:documentId` - Trigger the ingestion process for a document.
 `GET /ingestion/status/:pid` - Get the status of an ongoing ingestion process.
+
+
+
+
+
+
