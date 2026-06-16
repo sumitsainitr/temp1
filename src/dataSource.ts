@@ -6,6 +6,7 @@ config();
 
 const configService = new ConfigService();
 
+// datasource for db connection
 export default new DataSource({
   type: 'postgres',
   host: configService.get('DB_HOST'),
