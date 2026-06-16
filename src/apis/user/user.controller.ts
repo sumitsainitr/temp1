@@ -24,6 +24,7 @@ export class UserController {
 
   @Get()
   async findAll() {
+    // find all users
     return this.userService.findAll();
   }
 
