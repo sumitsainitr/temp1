@@ -33,6 +33,7 @@ export class S3Service {
   }
 
   async upload(fileKey: string, fileContent: Buffer, mimetype: string) {
+    console.log('upload');
     await this.s3Client
       .upload({
         Bucket: this.bucketName,
