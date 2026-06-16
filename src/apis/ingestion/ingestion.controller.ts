@@ -5,6 +5,7 @@ import { Roles } from '../../shared/utils/constants';
 import { SetRole } from '../shared/decorators/role.decortor';
 import { RoleGuard } from '../shared/guards/role.guard';
 
+// data ingestion controller
 @Controller('ingestion')
 @SetRole(Roles.ADMIN, Roles.EDITOR)
 @UseGuards(AuthGuard)
